@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Test Case Importer: Preview Mappings Before Migrating Existing Cases](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-importer/)
+- [Test Case Retrieval: Find Traceable Candidates for Reuse](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-retrieval/)
+- [Agentic AI Governance for Testing: Bringing Permissions, Accountability, and Evidence into the Workflow](https://inaodeng.com/en/blog/ai-testing/agentic-ai-governance-testing/)
+- [Regression Testing vs Retesting: Key Differences and Best Practices](https://inaodeng.com/en/blog/ai-testing/regression-testing-vs-retesting/)
 - [Skill Prose Contract Review: Find inconsistencies among promises, boundaries, and examples](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-prose-review/)
 - [Process Prose Trimming Skill: Remove Residue, Preserve Contracts and Facts](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-prose-trim/)
-- [Skill Change Verification: Check the Contract After an Edit](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-change-verification/)
-- [Testing Bottleneck Analysis Skill: Separate Wait, Execution, and Rework](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-testing-bottleneck-analysis/)
-- [How to Become a Successful Software Tester in the Age of AI](https://inaodeng.com/en/blog/ai-testing/ai-era-successful-software-tester/)
-- [AI Has Made Software Development Faster. Has Quality Improved? From Bugbergs to Bottlenecks](https://inaodeng.com/en/blog/ai-testing/ai-quality-bugberg-bottlenecks/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
