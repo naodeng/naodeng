@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [大量历史测试用例如何安全迁移？先验证字段映射，再执行导入](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-importer/)
+- [测试用例越来越多，如何快速找到值得复用的历史用例？](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-retrieval/)
+- [当 AI Agent 开始自主执行测试，如何管好权限、责任与质量证据？](https://inaodeng.com/zh-cn/blog/ai-testing/agentic-ai-governance-testing/)
+- [Bug 修复验证通过了，为什么还需要回归测试？从再测试到回归测试的最佳实践](https://inaodeng.com/zh-cn/blog/ai-testing/regression-testing-vs-retesting/)
 - [AI Skill 看起来很专业，真的能做到它承诺的事情吗？从承诺、边界到示例验证](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-prose-review/)
 - [AI Skill 越改越复杂？如何清除无效指令，保留核心能力与约束](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-prose-trim/)
-- [AI Skill 更新后，如何确保原有能力没有退化？从触发、输出到约束验证](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-change-verification/)
-- [测试进度总是被拖慢？如何从等待、执行与返工中找到真正的瓶颈](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-testing-bottleneck-analysis/)
-- [AI 时代，如何成为一名优秀且成功的软件测试人员？](https://inaodeng.com/zh-cn/blog/ai-testing/ai-era-successful-software-tester/)
-- [AI 让软件研发更快了，但质量真的变得更好了吗？从 Bugberg 到质量瓶颈的思考](https://inaodeng.com/zh-cn/blog/ai-testing/ai-quality-bugberg-bottlenecks/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
