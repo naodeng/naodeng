@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Change-to-Regression: Separate Pre-Code Assumptions from Post-Code Evidence](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-change-to-regression/)
+- [Skill Quality Review: Check the Package and Keep Evidence Boundaries Clear](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-quality-review/)
 - [One-Page Test Strategy: Put Goals, Risks, and Test Choices on One Canvas](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-one-page-test-strategy/)
 - [Skill Evaluation: Use Reproducible Cases to Tell Whether a Change Helped](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-evaluation/)
 - [Test Case Importer: Preview Mappings Before Migrating Existing Cases](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-importer/)
 - [Test Case Retrieval: Find Traceable Candidates for Reuse](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-retrieval/)
-- [Agentic AI Governance for Testing: Bringing Permissions, Accountability, and Evidence into the Workflow](https://inaodeng.com/en/blog/ai-testing/agentic-ai-governance-testing/)
-- [Regression Testing vs Retesting: Key Differences and Best Practices](https://inaodeng.com/en/blog/ai-testing/regression-testing-vs-retesting/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
