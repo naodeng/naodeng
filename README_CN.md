@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [代码改完了，到底应该回归哪些测试？从变更假设到实际证据](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-change-to-regression/)
+- [SKILL.md 检查通过了，就能说明整个 AI Skill 质量合格吗？](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-quality-review/)
 - [如何用一页纸制定测试策略？从质量目标、风险分析到测试选择](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-one-page-test-strategy/)
 - [告别凭感觉优化 AI Skill：如何用可复现的评测案例验证改进效果](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-evaluation/)
 - [大量历史测试用例如何安全迁移？先验证字段映射，再执行导入](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-importer/)
 - [测试用例越来越多，如何快速找到值得复用的历史用例？](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-retrieval/)
-- [当 AI Agent 开始自主执行测试，如何管好权限、责任与质量证据？](https://inaodeng.com/zh-cn/blog/ai-testing/agentic-ai-governance-testing/)
-- [Bug 修复验证通过了，为什么还需要回归测试？从再测试到回归测试的最佳实践](https://inaodeng.com/zh-cn/blog/ai-testing/regression-testing-vs-retesting/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
