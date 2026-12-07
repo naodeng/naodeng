@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [代码 Review 通过、自动化测试全绿，就能放心合并了吗？PR 质量审查实践](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-pr-quality-review/)
+- [测试用例写了很多，如何知道关键需求有没有被遗漏？从需求到测试的追溯实践](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-requirement-to-test/)
 - [代码改完了，到底应该回归哪些测试？从变更假设到实际证据](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-change-to-regression/)
 - [SKILL.md 检查通过了，就能说明整个 AI Skill 质量合格吗？](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-quality-review/)
 - [如何用一页纸制定测试策略？从质量目标、风险分析到测试选择](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-one-page-test-strategy/)
 - [告别凭感觉优化 AI Skill：如何用可复现的评测案例验证改进效果](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-evaluation/)
-- [大量历史测试用例如何安全迁移？先验证字段映射，再执行导入](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-importer/)
-- [测试用例越来越多，如何快速找到值得复用的历史用例？](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-test-case-retrieval/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
