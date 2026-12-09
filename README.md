@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Quality Orchestration: Let Agents Test, Keep Release Decisions Accountable](https://inaodeng.com/en/blog/ai-testing/ai-quality-orchestration/)
+- [TDD Quality Workflow: Keep Evidence for Red, Green, and Refactor](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-tdd-quality-workflow/)
 - [PR Quality Review: Read Code Risk, Test Effectiveness, and Evidence Together](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-pr-quality-review/)
 - [Requirement-to-Test: Preserve Sources and Make Verification Traceable](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-requirement-to-test/)
 - [Change-to-Regression: Separate Pre-Code Assumptions from Post-Code Evidence](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-change-to-regression/)
 - [Skill Quality Review: Check the Package and Keep Evidence Boundaries Clear](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-quality-review/)
-- [One-Page Test Strategy: Put Goals, Risks, and Test Choices on One Canvas](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-one-page-test-strategy/)
-- [Skill Evaluation: Use Reproducible Cases to Tell Whether a Change Helped](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-evaluation/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
