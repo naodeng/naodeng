@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 特性发布工作流 Skill：从评测证据到上线决策与回滚](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-feature-release-workflow/)
+- [AI 生成代码评审 Skill：从代码实现、测试有效性到生成证据](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-generated-code-review/)
 - [研发团队的质量工程转型：为测试留出深度，让质量成为团队能力](https://inaodeng.com/zh-cn/blog/ai-testing/dvsa-quality-engineering/)
 - [怎样和 AI 一起做测试：从清晰提问到安全边界](https://inaodeng.com/zh-cn/blog/ai-testing/how-to-talk-to-ai/)
 - [AI Agent 执行的测试全部通过，就能放心发布了吗？从测试执行到质量决策](https://inaodeng.com/zh-cn/blog/ai-testing/ai-quality-orchestration/)
 - [测试先失败、再通过，就意味着真正做到了 TDD 吗？从开发流程到质量证据](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-tdd-quality-workflow/)
-- [代码 Review 通过、自动化测试全绿，就能放心合并了吗？PR 质量审查实践](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-pr-quality-review/)
-- [测试用例写了很多，如何知道关键需求有没有被遗漏？从需求到测试的追溯实践](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-requirement-to-test/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
