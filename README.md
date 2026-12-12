@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Feature Release Workflow: Carry evaluation evidence through rollout and rollback](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-feature-release-workflow/)
+- [AI-Generated Code Review: Review implementation, tests, and provenance together](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-generated-code-review/)
 - [Quality Engineering at the DVSA: Build Depth and Share Quality Ownership](https://inaodeng.com/en/blog/ai-testing/dvsa-quality-engineering/)
 - [How to Work with AI on Testing: Clear Prompts, Evidence, and Boundaries](https://inaodeng.com/en/blog/ai-testing/how-to-talk-to-ai/)
 - [AI Quality Orchestration: Let Agents Test, Keep Release Decisions Accountable](https://inaodeng.com/en/blog/ai-testing/ai-quality-orchestration/)
 - [TDD Quality Workflow: Keep Evidence for Red, Green, and Refactor](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-tdd-quality-workflow/)
-- [PR Quality Review: Read Code Risk, Test Effectiveness, and Evidence Together](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-pr-quality-review/)
-- [Requirement-to-Test: Preserve Sources and Make Verification Traceable](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-requirement-to-test/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
