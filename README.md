@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Structured Output Testing Skill: Validate JSON, schemas, and business meaning separately](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-structured-output-testing/)
+- [Why Is the Test Team Always Busy? Seven Sources of Quality Friction](https://inaodeng.com/en/blog/quality-engineering-friction/01-seven-frictions/)
 - [MCP Server Testing: Check protocol, tools, and side effects against a declared revision](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-mcp-server-testing/)
 - [Skill Security Review: Trace instructions, authority, data, and dependencies](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-security-review/)
 - [From a Model Catalog 404 to Pure Chat: dsh-qa v0.8.1 and DeepSeek Harness 0.3.0-rc.1](https://inaodeng.com/en/blog/ai-testing/dsh-qa-harness-model-catalog-404-pure-chat/)
 - [AI Feature Release Workflow: Carry evaluation evidence through rollout and rollback](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-feature-release-workflow/)
-- [AI-Generated Code Review: Review implementation, tests, and provenance together](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-generated-code-review/)
-- [Quality Engineering at the DVSA: Build Depth and Share Quality Ownership](https://inaodeng.com/en/blog/ai-testing/dvsa-quality-engineering/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
