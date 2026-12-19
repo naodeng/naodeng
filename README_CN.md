@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [结构化输出测试 Skill：把 JSON、Schema 和业务语义分开验证](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-structured-output-testing/)
+- [为什么测试团队总是很忙？影响软件交付的七大质量阻力](https://inaodeng.com/zh-cn/blog/quality-engineering-friction/01-seven-frictions/)
 - [MCP 服务端测试 Skill：从协议版本到工具副作用的可复核检查](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-mcp-server-testing/)
 - [Skill 安全审查：静态追踪指令、权限、数据与依赖](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-skill-security-review/)
 - [从模型目录 404 到 Pure Chat：dsh-qa v0.8.1 适配 DeepSeek Harness 0.3.0-rc.1 复盘](https://inaodeng.com/zh-cn/blog/ai-testing/dsh-qa-harness-model-catalog-404-pure-chat/)
 - [AI 特性发布工作流 Skill：从评测证据到上线决策与回滚](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-feature-release-workflow/)
-- [AI 生成代码评审 Skill：从代码实现、测试有效性到生成证据](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-ai-generated-code-review/)
-- [研发团队的质量工程转型：为测试留出深度，让质量成为团队能力](https://inaodeng.com/zh-cn/blog/ai-testing/dvsa-quality-engineering/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
