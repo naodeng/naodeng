@@ -68,12 +68,12 @@
 ## 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 做测试，哪些场景真的有效？哪些还需要探索？](https://inaodeng.com/zh-cn/blog/ai-testing/ai-testing-2026-evidence-update/02-ai-testing-applicability/)
+- [AI 生成了 100 条测试用例，怎样判断它们真的有用？](https://inaodeng.com/zh-cn/blog/ai-testing/ai-testing-2026-evidence-update/03-evaluating-test-cases/)
 - [2026 年，测试人员到底是怎么用 AI 做测试的？](https://inaodeng.com/zh-cn/blog/ai-testing/ai-testing-2026-evidence-update/01-how-testers-use-ai/)
 - [如何找到真正拖慢测试的原因？质量工程阻力分析与治理指南](https://inaodeng.com/zh-cn/blog/quality-engineering-friction/04-management-guide/)
 - [质量门禁拖慢了交付？有些阻力恰恰是必要的](https://inaodeng.com/zh-cn/blog/quality-engineering-friction/02-constructive-friction/)
 - [AI 写代码越来越快，为什么软件交付还是那么慢？](https://inaodeng.com/zh-cn/blog/quality-engineering-friction/03-ai-friction/)
-- [结构化输出测试 Skill：把 JSON、Schema 和业务语义分开验证](https://inaodeng.com/zh-cn/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-structured-output-testing/)
-- [为什么测试团队总是很忙？影响软件交付的七大质量阻力](https://inaodeng.com/zh-cn/blog/quality-engineering-friction/01-seven-frictions/)
 <!-- BLOG-POST-LIST:END -->
 
 [查看所有文章](https://inaodeng.com)
