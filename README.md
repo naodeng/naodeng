@@ -75,12 +75,12 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Which AI Testing Use Cases Work Today, and Which Still Need Exploration?](https://inaodeng.com/en/blog/ai-testing/ai-testing-2026-evidence-update/02-ai-testing-applicability/)
+- [AI Generated 100 Test Cases. How Do You Know They Are Useful?](https://inaodeng.com/en/blog/ai-testing/ai-testing-2026-evidence-update/03-evaluating-test-cases/)
 - [How Are Testers Using AI in 2026? A Practical Look Beyond Test Generation](https://inaodeng.com/en/blog/ai-testing/ai-testing-2026-evidence-update/01-how-testers-use-ai/)
 - [How to Find What Is Really Slowing Testing: A Quality Friction Analysis and Governance Guide](https://inaodeng.com/en/blog/quality-engineering-friction/04-management-guide/)
 - [Do Quality Gates Slow Delivery? Some Friction Is Worth Keeping](https://inaodeng.com/en/blog/quality-engineering-friction/02-constructive-friction/)
 - [AI Makes Coding Faster. Why Has Delivery Friction Not Disappeared?](https://inaodeng.com/en/blog/quality-engineering-friction/03-ai-friction/)
-- [Structured Output Testing Skill: Validate JSON, schemas, and business meaning separately](https://inaodeng.com/en/blog/ai-testing/awesome-qa-skills/awesome-qa-skills-structured-output-testing/)
-- [Why Is the Test Team Always Busy? Seven Sources of Quality Friction](https://inaodeng.com/en/blog/quality-engineering-friction/01-seven-frictions/)
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles](https://inaodeng.com)
